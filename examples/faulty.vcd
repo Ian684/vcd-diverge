@@ -1,0 +1,27 @@
+$timescale 10 ps $end
+$scope module top $end
+$var wire 4 q data [3:0] $end
+$var wire 1 k clk $end
+$var reg 1 s state $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0k
+0s
+b0 q
+$end
+#1000
+1k
+1s
+b11 q
+#2000
+0k
+#3000
+1k
+bx q
+#4000
+0k
+0s
+b101 q
+#5000

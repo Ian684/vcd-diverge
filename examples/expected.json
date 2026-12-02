@@ -1,0 +1,44 @@
+{
+  "status": "different",
+  "reference_end_fs": 50000000,
+  "candidate_end_fs": 50000000,
+  "comparison_end_fs": 50000000,
+  "first_divergence_fs": 30000000,
+  "matched_signals": 3,
+  "different_signals": 2,
+  "missing_in_reference": [],
+  "missing_in_candidate": [],
+  "incompatible_signals": [],
+  "signals": [
+    {
+      "name": "top.data[3:0]",
+      "width": 4,
+      "first_divergence_fs": 30000000,
+      "mismatch_duration_fs": 10000000,
+      "mismatch_intervals": 1,
+      "reference_value": "0101",
+      "candidate_value": "xxxx",
+      "endpoint_mismatch": false
+    },
+    {
+      "name": "top.state",
+      "width": 1,
+      "first_divergence_fs": 30000000,
+      "mismatch_duration_fs": 10000000,
+      "mismatch_intervals": 1,
+      "reference_value": "0",
+      "candidate_value": "1",
+      "endpoint_mismatch": false
+    },
+    {
+      "name": "top.clk",
+      "width": 1,
+      "first_divergence_fs": null,
+      "mismatch_duration_fs": 0,
+      "mismatch_intervals": 0,
+      "reference_value": null,
+      "candidate_value": null,
+      "endpoint_mismatch": false
+    }
+  ]
+}
