@@ -1,3 +1,7 @@
+<!-- banner:start -->
+<p align="center"><img src="docs/images/banner.png" alt="vcd-diverge" width="100%"></p>
+<!-- banner:end -->
+
 # VCD Diverge
 
 VCD Diverge is a dependency-free command-line tool for comparing two digital
@@ -7,6 +11,32 @@ differences over the traces' common observation interval.
 
 This is a debugging aid. It is not formal equivalence, fault causality,
 hardware certification, or a full VCD implementation.
+
+<!-- glance:start -->
+## At a glance
+
+![vcd-diverge terminal demo](docs/images/demo.gif)
+
+### Quick start
+
+```sh
+git clone https://github.com/Ian684/vcd-diverge.git
+cd vcd-diverge
+python vcd_diverge.py examples/golden.vcd examples/faulty.vcd
+python vcd_diverge.py examples/golden.vcd examples/faulty.vcd --format csv
+```
+
+### Architecture
+
+![vcd-diverge architecture](docs/images/architecture.svg)
+
+### Example results
+
+![The example traces drawn from the VCD files; the shaded window is the mismatch interval the tool reports.](docs/images/results.svg)
+
+*The example traces drawn from the VCD files; the shaded window is the mismatch interval the tool reports. Generated from the tool's own output on the bundled examples.*
+
+<!-- glance:end -->
 
 ## Requirements and usage
 
